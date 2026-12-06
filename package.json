@@ -1,0 +1,12 @@
+{
+  "name": "codealpha-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Portfolio Website - CodeAlpha Frontend Development Internship, Task 3",
+  "scripts": {
+    "start": "serve -l 3000 ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
